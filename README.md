@@ -1,6 +1,6 @@
 # ROI Time Series Processing Pipeline (MATLAB)
 
-Scripts for extracting ROI time series from preprocessed fMRI data and preparing them for analysis (e.g., functional connectivity). Adapted from the Menon lab (Stanford SCSNL) scripts originally written by Weidong Cai, and generalized so they can run in any lab's computing environment.
+Scripts for extracting ROI time series from preprocessed fMRI data and preparing them for analysis (e.g., functional connectivity).
 
 ## Pipeline overview
 
