@@ -218,7 +218,3 @@ Changing `S.outputPrefix` or `S.extractValue` in step 1 changes the file names, 
 | `fir1/filtfilt not found` | Signal Processing Toolbox is required for step 3 |
 | `Missing file: ...` (step 4) | The previous step failed for that subject, or `inputPrefix` doesn't match; or set `S.onMissing = 'skip'` |
 | Subject IDs lose leading zeros in file names | Set `S.subjectPadWidth` to the full ID width |
-
-## Credits
-
-Original scripts by Weidong Cai (Stanford Cognitive and Systems Neuroscience Laboratory), adapted for general use. If you use this pipeline in a publication, please cite the relevant tools (SPM, MarsBaR) and describe the filtering and normalization steps in your methods.
